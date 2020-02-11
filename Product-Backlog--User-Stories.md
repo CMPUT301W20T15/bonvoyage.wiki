@@ -1,13 +1,16 @@
 # **Needs in (Partial) User Story Form**
-# **User needs are expressed in the form of partial user stories:**
-# **As a <role>, I want <goal>.**
-# **These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.**
+
+**User needs are expressed in the form of partial user stories:**
+
+**As a < role >, I want < goal >.**
+
+**These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.**
 
 **Requests**
-US 01.01.01
-As a rider, I want to request rides between two locations.
-US 01.02.01
-As a rider, I want to see current request I have open.
+| Type | ID | Description|
+| --- | --- | --- | 
+| US | 01.01.01 | As a rider, I want to request rides between two locations.|
+| US | 01.02.01 | As a rider, I want to see current request I have open. |
 US 01.03.01
 As a rider, I want to be notified if my request is accepted.
 US 01.04.01
