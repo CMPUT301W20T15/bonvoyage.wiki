@@ -1,0 +1,1 @@
+How our team divided the workload.
