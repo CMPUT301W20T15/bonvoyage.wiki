@@ -1,1 +1,7 @@
-How our team divided the workload.
+# Part 2 
+## Joe
+## Debangana
+## Nomar
+## Nicole
+## Nasiv
+## Nick
