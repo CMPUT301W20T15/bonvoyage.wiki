@@ -1,7 +1,7 @@
-# Part 2 
-## Joe
-## Debangana
-## Nomar
-## Nicole
-## Nasiv
-## Nick
+# Part 2
+**Joe**
+**Debangana**
+**Nomar**
+**Nasiv**
+**Nicole**
+**Nick**
