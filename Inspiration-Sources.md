@@ -1,1 +1,0 @@
-This contains inspiration sourced used in our mock uber app.
