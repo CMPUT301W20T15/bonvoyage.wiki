@@ -1,4 +1,19 @@
 # BonVoyage
+# Terminology
+**User**: An individual that uses the application for planning trips
+**Rider**: A user that intends to request trips from their geo-location and their decided destination.
+**Driver**: A user that provides travel services by accepting a _Rider_ travel request.
+**Trip**: The distance between a start geo-location and end geo-location on a map.
+**Travel Request**: An active offer of a trip that for a Rider.
+**Travel Status**: The state of the travel request (accepted, pending, declined)
+**Geo-Location**: An estimate of a real-time geographical location of the user.
+**User Profile**: The user's contact information, currency and travel history of the user.
+**Rating**: A ranking of the Driver's overall service (quality, performance).
+**Travel History**: The list of previous travel requests taken by the user.
+**Currency Request**: 
+**QR-Bucks**: A form of digital currency (Note: QR-Bucks do not exist yet, please enable the generation and scanning of QR-Bucks for payment. It can be dummy values like "Abram owes me $10.00")
+**Offline Mode**: Ability to access certain functionalities while disconnected from the Internet (viewing current request or accepting requests of the application)
+
 # Reference Sources
 # License
 Copyright (c) 2020 CMPUT301W20T15
