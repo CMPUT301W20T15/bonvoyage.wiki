@@ -7,17 +7,17 @@
 **These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.**
 
 Priority: H, M, L (High, Medium, Low)
-Points: 1, 2, 3 (1 least effort, 3 most effort)
+Points: 1, 2, 3 (1 least hours, 3 most hours)
 
 ### Requests
 | Priority | Points | ID | Complete Rationale |
 | --- | --- | --- | --- |
-| H |  | US 01.01.01 | As a rider, I want to request rides between two locations. |
-| H |  | US 01.02.01 | As a rider, I want to see current request I have open. |
-| H |  | US 01.03.01 | As a rider, I want to be notified if my request is accepted. |
-| H |  | US 01.04.01 | As a rider, I want to cancel requests. |
-| L |  | US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request. |
-| L |  | US 01.06.01 | As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. |
+| H | 2 | US 01.01.01 | As a rider, I want to request rides between two locations. |
+| H | 2 | US 01.02.01 | As a rider, I want to see current request I have open. |
+| H | 3 | US 01.03.01 | As a rider, I want to be notified if my request is accepted. |
+| H | 1 | US 01.04.01 | As a rider, I want to cancel requests. |
+| L | 1 | US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request. |
+| L | 1 | US 01.06.01 | As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. |
 | M |  | US 01.07.01 | As a rider, I want to confirm the completion of a request and enable payment. |
 | M |  | US 01.08.01 | As a rider, I want to cancel a ride before the rider picks me up. |
 | L |  | US 1.10.01 | As a rider, I want to see the driver's profile and ratings. |
