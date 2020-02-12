@@ -5,6 +5,7 @@
 **As a < role >, I want < goal >.**
 
 **These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.**
+
 Priority: H, M, L (High, Medium, Low)
 Points: 1, 2, 3 (1 least effort, 3 most effort)
 
