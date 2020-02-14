@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W20T15/bonvoyage/blob/master/doc/Part%202%20UML.png)
+![](https://github.com/CMPUT301W20T15/bonvoyage/blob/master/doc/uml/umldiagram.png)
