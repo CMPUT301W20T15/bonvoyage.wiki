@@ -10,9 +10,13 @@
 **User Profile**: The user's contact information, currency and travel history of the user.<br><br>
 **Rating**: A ranking of the Driver's overall service (quality, performance).<br><br>
 **Travel History**: The list of previous travel requests taken by the user.<br><br>
-**Currency Request**: <br><br>
+**Currency Request**: An active request for a driver to accept or decline currency from a rider<br><br>
 **QR-Bucks**: A form of digital currency (Note: QR-Bucks do not exist yet, please enable the generation and scanning of QR-Bucks for payment. It can be dummy values like "Abram owes me $10.00")<br><br>
 **Offline Mode**: Ability to access certain functionalities while disconnected from the Internet (viewing current request or accepting requests of the application)<br><br>
+
+## **Competitive Ride-sharing Apps**<br>
+**[Uber](https://www.uber.com/ca/en/)**<br><br>
+**[Lyft](https://www.lyft.com/)**<br><br>
 
 # Reference Sources
 # License
