@@ -10,7 +10,9 @@ A more comprehensive detail of a team members task is found in the projects tab.
 
 -UI Mockup for Sign in/Registration Screens
 
--Set up Github Wikipages
+-Set/Organize up Github Wikipages
+
+-Refine User Stories
 
 **Debangana**
 
