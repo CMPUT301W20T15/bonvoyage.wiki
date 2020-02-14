@@ -7,4 +7,5 @@ Project Part Two:
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/UML-Diagram">UML Diagrams</a>
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Product-Backlog--User-Stories" >User Stories</a>
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Glossary" >Glossary</a>
+<br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Work-Distribution" >Work Distribution</a>
 </span>
