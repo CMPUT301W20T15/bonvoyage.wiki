@@ -1,5 +1,3 @@
-# **Needs in (Partial) User Story Form**
-
 **User needs are expressed in the form of partial user stories:**
 
 **As a < role >, I want < goal >.**
