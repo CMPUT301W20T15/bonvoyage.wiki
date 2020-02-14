@@ -42,6 +42,8 @@ A more comprehensive detail of a team members task is found in the projects tab.
 
 -Rider UI Mockups
 
+-App Theme
+
 **Nick**
 
 -UML
