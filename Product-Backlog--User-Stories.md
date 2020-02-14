@@ -7,65 +7,65 @@
 **These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.**
 
 Priority: H, M, L (High, Medium, Low)
-Points: 1, 2, 3 (1 least hours, 3 most hours)
+Pt: 1, 2, 3 (1 least hours, 3 most hours)
 
 ### Requests
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
-| H | 2 | US 01.01.01 | As a rider, I want to request rides between two locations. |
-| H | 2 | US 01.02.01 | As a rider, I want to see current request I have open. |
-| H | 3 | US 01.03.01 | As a rider, I want to be notified if my request is accepted. |
-| H | 1 | US 01.04.01 | As a rider, I want to cancel requests. |
-| L | 1 | US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request. |
-| L | 1 | US 01.06.01 | As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. |
-| M | 1 | US 01.07.01 | As a rider, I want to confirm the completion of a request and enable payment. |
-| M | 2 | US 01.08.01 | As a rider, I want to cancel a ride before the rider picks me up. |
-| L | 1 | US 1.10.01 | As a rider, I want to see the driver's profile and ratings. |
-| L | 1 | US 1.11.01 | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. |
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
+| H | 2 | US 01.01.01 |  |  | As a rider, I want to request rides between two locations. |
+| H | 2 | US 01.02.01 |  |  | As a rider, I want to see current request I have open. |
+| H | 3 | US 01.03.01 |  |  | As a rider, I want to be notified if my request is accepted. |
+| H | 1 | US 01.04.01 |  |  | As a rider, I want to cancel requests. |
+| L | 1 | US 01.05.01 |  |  | As a rider, I want to be able to phone or email the driver who accepted a request. |
+| L | 1 | US 01.06.01 |  |  | As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. |
+| M | 1 | US 01.07.01 |  |  | As a rider, I want to confirm the completion of a request and enable payment. |
+| M | 2 | US 01.08.01 |  |  | As a rider, I want to cancel a ride before the rider picks me up. |
+| L | 1 | US 1.10.01 |  |  | As a rider, I want to see the driver's profile and ratings. |
+| L | 1 | US 1.11.01 |  |  | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. |
 
 ### Status
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
-| H | 3 | US 02.01.01 | As a rider or driver, I want to see the status of a request that I am involved in. |
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
+| H | 3 | US 02.01.01 |  |  | As a rider or driver, I want to see the status of a request that I am involved in. |
 
 ### User profile
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
-| H | 1 | US 03.01.01 | As a user, I want a profile with a unique username and my contact information. |
-| M | 2 | US 03.02.01 | As a user, I want to edit the contact information in my profile. |
-| M | 1 | US 03.03.01 | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.|
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
+| H | 1 | US 03.01.01 |  |  | As a user, I want a profile with a unique username and my contact information. |
+| M | 2 | US 03.02.01 |  |  | As a user, I want to edit the contact information in my profile. |
+| M | 1 | US 03.03.01 |  |  | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.|
 
 
 ### Searching
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
-| H | 3 | US 04.01.01 | As a driver, I want to browse and search for open requests by geo-location. |
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
+| H | 3 | US 04.01.01 |  |  | As a driver, I want to browse and search for open requests by geo-location. |
 
 ### Accepting
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
-| L-M | 2 | US 05.01.01 | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
-| H | 2 | US 05.02.01 | As a driver, I want to view the current active request. |
-| M | 2 | US 05.03.01 | As a driver, I want to be notified if my ride offer was accepted. |
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
+| L-M | 2 | US 05.01.01 |  |  | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
+| H | 2 | US 05.02.01 |  |  | As a driver, I want to view the current active request. |
+| M | 2 | US 05.03.01 |  |  | As a driver, I want to be notified if my ride offer was accepted. |
 
 ### Offline behavior
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
-| L-M | 3 | US 06.01.01 | As an driver, I want to see requests that I already accepted while offline. |
-| L-M | 3 | US 06.02.01 | As a rider, I want to see the current request, even if I am offline. |
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
+| L-M | 3 | US 06.01.01 |  |  | As an driver, I want to see requests that I already accepted while offline. |
+| L-M | 3 | US 06.02.01 |  |  | As a rider, I want to see the current request, even if I am offline. |
 
 ### Location
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
-| H | 1 | US 07.01.01 | As a rider, I want to specify a start and end geo locations on a map for a request. |
-| H | 1 | US 07.02.01 | As a driver, I want to view start and end geo locations on a map for a request. |
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
+| H | 1 | US 07.01.01 |  |  | As a rider, I want to specify a start and end geo locations on a map for a request. |
+| H | 1 | US 07.02.01 |  |  | As a driver, I want to view start and end geo locations on a map for a request. |
 
 ### Payment
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
-| L | 2 | US 08.01.01 | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. |
-| L | 3 | US 08.02.01 | As a driver I want to scan my rider's QR-Bucks to get paid! |
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
+| L | 2 | US 08.01.01 |  |  | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. |
+| L | 3 | US 08.02.01 |  |  | As a driver I want to scan my rider's QR-Bucks to get paid! |
 
 ### BONUS FEATURES
-| Priority | Points | ID | Complete Rationale |
-| --- | --- | --- | --- |
+| Priority | Pt | ID | TeamMem | Status | Complete Rationale |
+| --- | --- | --- | --- | --- | --- |
