@@ -1,4 +1,6 @@
-# Part 2
+
+***
+# Project Part 2
 **Joe**
 
 -UI Mockup for Splash
