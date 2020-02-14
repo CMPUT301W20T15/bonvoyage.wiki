@@ -80,3 +80,5 @@ Status: Current Status of User Story
 ### BONUS FEATURES
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
+| L | 1 | BONUS 1 | TBA | - | As a rider, I want a help option in the menu. |
+| L | 1 | BONUS 1 | TBA | - | As a driver, I want a help option in the menu. |
