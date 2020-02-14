@@ -1,6 +1,7 @@
 
 ***
 # Project Part 2
+##A more comprehensive detail of a team members task is found in the issues pages.
 **Joe**
 
 -UI Mockup for Splash
