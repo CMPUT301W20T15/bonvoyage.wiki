@@ -6,9 +6,17 @@
 
 **These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.**
 
+### LEGEND
+
 Priority: H, M, L (High, Medium, Low)
 
 Pt: 1, 2, 3 (1 least hours, 3 most hours)
+
+ID: UserStories ID
+
+TeamMem: Assigned Team Member(s)
+
+Status: Current Status of User Story
 
 
 ### Requests
