@@ -1,7 +1,8 @@
 
 ***
 # Project Part 2
-## A more comprehensive detail of a team members task is found in the issues pages.
+## A more comprehensive detail of a team members task is found in the projects tab.
+<br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/projects/2">Projects Board</a>
 
 **Joe**
 
