@@ -1,1 +1,1 @@
-This contains information of when features will be completed. (IN PROGRESS)
+This contains information of when features will be completed. (IN PROGRESS -Schedule will be finished soon)
