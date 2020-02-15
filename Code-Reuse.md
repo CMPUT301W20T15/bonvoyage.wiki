@@ -1,4 +1,15 @@
-# Citations for code used from other sources.
+# Citations for code and resources used from other sources.
+
+## Code
+
+## Wireframe Prototypes
+
+https://www.sketchappsources.com/resource/download-3038.html
+Wireframe by Steph Kelly
+
+https://www.sketchappsources.com/resource/download-3788.html
+Wireframe by Manav Madaan
+
 ## Images
 
 Splash/SignIn Screen:
