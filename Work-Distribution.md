@@ -26,6 +26,8 @@ A more comprehensive detail of a team members task is found in the projects tab.
 
 **Nomar**
 
+-UI Mockup Description
+
 -UI Mockups for Menu pages
 
 -Glossary
@@ -39,6 +41,8 @@ A more comprehensive detail of a team members task is found in the projects tab.
 -Complete User Stories Rationale
 
 **Nicole**
+
+-Interactive Storyboard
 
 -Driver UI Mockups
 
