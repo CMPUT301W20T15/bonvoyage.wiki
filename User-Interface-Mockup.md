@@ -17,15 +17,24 @@ On the top left on the screen, the three dash icon allows for users to expand a 
 When expanded, the user's name is displayed at the top left with their photo (if provided). Below their photo and name, is a list of different options that will help the user navigate their needs.
 ### Your Trips 
 ![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/Rider_Your_Trip.PNG)\
-When selected, it will open a new activity that shows the user's trip history. The trip history can be sorted by most recent, oldest, total cost, etc. For the rider, they will see the previous trip requests that has information on the date at which the trip took place, the driver's information, the rating the rider gave the rider, and the total cost. These trip requests can be selected to see further information like start location and end location, the visual distance between those locations, and the QR-Buck Code (expired) used to pay.
+When selected, it will open a new activity that shows the user's trip history. The trip history can be sorted by most recent, oldest, total cost, etc. For the rider, they will see the previous trip requests that has information on the date at which the trip took place, the driver's information, the rating the rider gave the rider, and the total cost. These trip requests can be selected to see further information like start location and end location, the visual distance between those locations, and the QR-Buck Code (expired) used to pay. There is a back arrow at the top left to allow the user to go back to the menu options.
+
 <br><br>
 ![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/Driver_Trip_History_.PNG)\
 Likewise, the driver is also able to see their trip history that shows the information on the date at which the trip took place, the rider's information, the rating they gave you, and the total cost
 <br><br>
 
 ### Payments
-
-
+![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/User_Payment.PNG)\
+If the user selects the payment option in the menu it displays their current balance (in QR-Bucks). They have the option to add funds to their existing balance. Also, an auto-refill option allows the user to automatically add balance once the user's current balance runs out. The voucher/coupon option allows the user to redeem promotion/voucher codes to add to the the user's current balance.
+<br><br>
+### Settings
+![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/User_Setting_Options.PNG)\
+If the user selects the setting option in the menu it displays the user's information (Full Name, Phone Number, and Email), the user's favorite addresses/locations, and the ability to sign out of the app. If the user's information is selected then it will display personal information—like username, first name, last name, password, phone number, and email. When selecting any of these elements it allows the user to change them respective if the user enters their password. Changing the user's password to a new password requires them to know their current password or send a verification text message to their phone number (if verified).
+<br><br>
+### Help
+![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/User_Help.PNG)\
+If the user selects the help option in the menu it displays the user of various of options to inquiry specific information. Trip issues provides a basic process of what to do when have a trip issue and the ability to report that issue to the company. Refunds allow for the user to revoke an amount of their current balance within certain conditions. Accessibility offers those with more attentive transportation needs to be able to receive trip services. The other tab has more specific topics that provide additional information to the user. 
 
 # For the Rider(s)
 These user interfaces will be seen by the riders. The riders will be able to plan trips, see their trip history, manage their profile, access their payments, and access additional information through the help tab.
