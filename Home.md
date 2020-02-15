@@ -14,8 +14,8 @@ Debangana Ghosh - orackle
 Nicole Hagerman - nicolelisa
 
 <span style = "height:200px; width:200px; background-color: #f6d365; background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);">
-Project Part Two:
 <br>
+Project Part Two:
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/UML-Diagram">UML Diagrams</a>
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/User-Interface-Mockup" >User Interface Mockups</a>
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Interactive-Storyboard" >Interactive Storyboard</a>
