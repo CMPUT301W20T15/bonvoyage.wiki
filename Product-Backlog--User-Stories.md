@@ -82,3 +82,10 @@ Status: Current Status of User Story
 | --- | --- | --- | --- | --- | --- |
 | L | 1 | BONUS 1 | TBA | - | As a rider, I want a help option in the menu. |
 | L | 1 | BONUS 1 | TBA | - | As a driver, I want a help option in the menu. |
+| L | 1 | BONUS 2 | TBA | - | As a rider, I want to report a driver for inappropriate behaviour. |
+| L | 1 | BONUS 2 | TBA | - | As a driver, I want to report a user for inappropriate behaviour. |
+| L | 1 | BONUS 3 | TBA | - | As a rider, I want to sign in with Google(or Twitter or Facebook). |
+| L | 1 | BONUS 3 | TBA | - | As a driver, I want to sign in with Google(or Twitter or Facebook). |
+| L | 1 | BONUS 4 | TBA | - | As a rider, I want to take a photo for my profile picture. |
+| L | 1 | BONUS 4 | TBA | - | As a driver, I want to take a photo for my profile picture. |
+| L | 1 | BONUS 5 | TBA | - | As a rider, I want a time estimate of the ride remaining. |
