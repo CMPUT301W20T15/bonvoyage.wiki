@@ -1,17 +1,17 @@
 # Welcome to the bonvoyage wiki!
 
 ## Team Members
-nanderso | nick98anderson
+Nick Anderson - nick98anderson
 
-joe2 | jha8
+Joe Ha - jha8
 
-npchavez | nmrchvz
+Nomar Chavez - nmrchvz
 
-nasiv | anasiv
+Nasiv Adhikari - anasiv
 
-debangan | orackle
+Debangana Ghosh - orackle
 
-nhagerma | nicolelisa
+Nicole Hagerman - nicolelisa
 
 <span style = "height:200px; width:200px; background-color: #f6d365; background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);">
 <br>
