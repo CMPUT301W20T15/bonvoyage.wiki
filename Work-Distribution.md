@@ -6,6 +6,8 @@ A more comprehensive detail of a team members task is found in the projects tab.
 
 **Joe**
 
+-Create UI Mockups for missing requirements
+
 -UI Mockup for Splash
 
 -UI Mockup for Sign in/Registration Screens
