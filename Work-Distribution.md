@@ -5,6 +5,7 @@ A more comprehensive detail of a team members task is found in the projects tab.
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/projects/2">Projects Board</a>
 
 **Joe**
+-Create non-interactive storyboard
 
 -Create UI Mockups for missing requirements
 
@@ -27,6 +28,8 @@ A more comprehensive detail of a team members task is found in the projects tab.
 -Review User Stories
 
 **Nomar**
+
+-UI Mockup Wiki
 
 -UI Mockup Description
 
