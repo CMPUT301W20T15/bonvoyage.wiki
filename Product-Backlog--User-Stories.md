@@ -89,3 +89,6 @@ Status: Current Status of User Story
 | L | 1 | BONUS 4 | TBA | - | As a rider, I want to take a photo for my profile picture. |
 | L | 1 | BONUS 4 | TBA | - | As a driver, I want to take a photo for my profile picture. |
 | L | 1 | BONUS 5 | TBA | - | As a rider, I want a time estimate of the ride remaining. |
+| L | 1 | BONUS 6 | TBA | - | As a rider, I want to see the vehicle type. |
+| L | 1 | BONUS 7 | TBA | - | As a rider, I want to see the license plate of the driver. |
+| L | 1 | BONUS 8 | TBA | - | As a rider, I want to see the capacity of the vehicle. |
