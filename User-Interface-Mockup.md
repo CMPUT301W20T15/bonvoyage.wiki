@@ -6,9 +6,13 @@ the user will see the two options pop up, giving the option to 'Sign In' or 'Reg
 has an existing account they will be able to log in with their username and/or email and their password. 
 If the user does not have an account they can register as a new user by providing information for the 
 respective fields (Full Name, Email Address, Username, etc.)
+# For the User
+These user interfaces will be seen by both the rider and the driver. Settings, profile, payments, additional information are accessed by any user. 
 
-# For Riders
-These user interfaces will be seen by riders. The riders will be able to plan trips, see their trip history, manage their profile, access their payments, and access additional information through the help tab.
+/
+
+# For the Riders
+These user interfaces will be seen by the riders. The riders will be able to plan trips, see their trip history, manage their profile, access their payments, and access additional information through the help tab.
 ## Trip Planning
 ![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/Rider_Trip_Planning.PNG)
 When successfully logging in and/or registering, the rider will be displayed in the app's main landing page. From there the user can see options that allow the rider to plan a trip. Current location is the rider's geo-location by default which is where the driver will pick up the rider. However, they can select a new location on the map (that is not their geo-location) that will be their start location. The add destination button is the rider's desired location that they intend to be dropped off to. By selecting the destination button, the user will be able to search a location through a map or a searched address. Once both the start and end location is determined, the rider will be able to request a driver and see the estimated fare — calculated based on distance and service, for the trip. Also, if the rider wants to go back for any reason they can by selecting the back arrow and will show the rider their selection start location and end location. When the rider is ready, they can press the request driver button to send a trip request to the closest and/or local driver that it near the start location. After sending a trip request, a display will show the trip information, estimated fare, and the ability to cancel the request before a driver accepts the trip request.
@@ -18,3 +22,8 @@ Once the trip is accepted by a driver, the rider will be able to see the driver'
 <br><br>
 ![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/Rider_Rating_BadPayment.PNG)\
 After the completion of the trip request, the rider will be able to rank their experience and rate their driver or they can rate their driver later through trip history. If the transaction failed to process then further information will be provided to resolve this issue. 
+<br><br>
+# For the Drivers
+These user interfaces will be seen by the drivers. The driver will be able to available trip request, see their trip history, manage their profile, access their payments, and access additional information through the help tab.
+## Trip Services
+
