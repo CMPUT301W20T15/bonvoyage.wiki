@@ -24,6 +24,6 @@ Project Part Two:
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Glossary" >Glossary</a>
 <br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Work-Distribution" >Work 
 Distribution</a>
-
+<br>
 Project Part Three:
 </span>
