@@ -1,5 +1,7 @@
 # Meeting for Week Feb. 26
 
+Assigned Tasks To Be Completed Before Next Lab Session
+
 Debangana
 
 Joe
