@@ -1,4 +1,4 @@
-# Meeting for Week Feb. 26
+# Meeting for Week Feb. 24-28
 
 Meeting Notes
 
@@ -11,11 +11,11 @@ Meeting Notes
 -Clarify expectations/What is expected to be completed by next Sprint Meeting.
 
 
-# Meeting for Week March. 4
+# Meeting for Week March. 2-6
 
 Assigned Tasks To Be Completed Before Next Lab Session
 
-# Meeting for Week March. 11
+# Meeting for Week March. 9-13
 
 Assigned Tasks To Be Completed Before Next Lab Session
 
