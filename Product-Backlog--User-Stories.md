@@ -22,7 +22,7 @@ B - Backlog - Complete earlier but not a huge priority.
 
 C - Completed
 
-- N/A
+-N/A
 
 
 ### Requests
