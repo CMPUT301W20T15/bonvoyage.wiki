@@ -15,9 +15,13 @@ ID: UserStories ID
 TeamMem: Assigned Team Member(s)
 
 Status: Current Status of User Story
+
 IP - In Progress
+
 B - Backlog - Complete earlier but not a huge priority.
+
 C - Completed
+
 - N/A
 
 
