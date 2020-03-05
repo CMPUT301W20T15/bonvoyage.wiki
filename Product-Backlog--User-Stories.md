@@ -15,6 +15,9 @@ ID: UserStories ID
 TeamMem: Assigned Team Member(s)
 
 Status: Current Status of User Story
+IP - In Progress
+C - Completed
+- N/A
 
 
 ### Requests
