@@ -13,7 +13,16 @@ Meeting Notes
 
 # Meeting for Week March. 2-6
 
-Assigned Tasks To Be Completed Before Next Lab Session
+Rohan Feedback:
+-Update UML/User stories.
+-Use controllers to access firebase.
+-Have bare min requirements (rider and driver interaction, map, and payment).
+-95% of the app tested.
+-Suggested: 
+Geolocation has auto complete.
+During a firebase transaction, when the internet quits, what to do.
+-->Use sqlite that has the api functionality of firebase (store locally), when connected back, update the firebase if needed. 
+
 
 # Meeting for Week March. 9-13
 
