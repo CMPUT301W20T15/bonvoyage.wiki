@@ -20,44 +20,44 @@ Status: Current Status of User Story
 ### Requests
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
-| H | 2 | US 01.01.01 | TBA | - | As a rider, I want to request rides between two locations. |
-| H | 2 | US 01.02.01 | TBA | - | As a rider, I want to see current request I have open. |
-| H | 3 | US 01.03.01 | TBA | - | As a rider, I want to be notified if my request is accepted. |
-| H | 1 | US 01.04.01 | TBA | - | As a rider, I want to cancel requests. |
+| H | 2 | US 01.01.01 | Debangana | - | As a rider, I want to request rides between two locations. |
+| H | 2 | US 01.02.01 | Nick, Nicole | - | As a rider, I want to see current request I have open. |
+| H | 3 | US 01.03.01 | Nomar, Joe | - | As a rider, I want to be notified if my request is accepted. |
+| H | 1 | US 01.04.01 | Nick, Nicole, Nomar, Joe | - | As a rider, I want to cancel requests. |
 | L | 1 | US 01.05.01 | TBA | - | As a rider, I want to be able to phone the driver who accepted a request. |
 | L | 1 | US 01.05.01 | TBA | - | As a rider, I want to be able to email the driver who accepted a request. |
 | L | 1 | US 01.06.01 | TBA | - | As a rider, I want an estimate of a fair fare to offer to drivers. |
 | L | 1 | US 01.06.01 | TBA | - | As a rider, I want to offer a higher fair fare to drivers. |
-| M | 1 | US 01.07.01 | TBA | - | As a rider, I want to confirm the completion of a request and enable payment. |
-| M | 2 | US 01.08.01 | TBA | - | As a rider, I want to cancel a ride before the rider picks me up. |
-| L | 1 | US 1.10.01 | TBA | - | As a rider, I want to see the driver's profile and ratings. |
+| M | 1 | US 01.07.01 | Nasiv | - | As a rider, I want to confirm the completion of a request and enable payment. |
+| M | 2 | US 01.08.01 | Nicole, Nick, Nomar, Joe | - | As a rider, I want to cancel a ride before the rider picks me up. |
+| L | 1 | US 1.10.01 | Nomar, Joe | - | As a rider, I want to see the driver's profile and ratings. |
 | L | 1 | US 1.11.01 | TBA | - | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. |
 
 ### Status
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
-| H | 3 | US 02.01.01 | TBA | - | As a rider or driver, I want to see the status of a request that I am involved in. |
+| H | 3 | US 02.01.01 | Nomar, Joe, Nick, Nicole | - | As a rider or driver, I want to see the status of a request that I am involved in. |
 
 ### User profile
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
-| H | 1 | US 03.01.01 | TBA | - | As a user, I want a profile with a unique username. |
-| H | 1 | US 03.01.01 | TBA | - | As a user, I want a profile with my contact information. |
-| M | 2 | US 03.02.01 | TBA | - | As a user, I want to edit the contact information in my profile. |
-| M | 1 | US 03.03.01 | TBA | - | As a user, I want to, when a username is presented for a dialogue interface, retrieve and show its contact information.|
+| H | 1 | US 03.01.01 | Nomar, Joe | - | As a user, I want a profile with a unique username. |
+| H | 1 | US 03.01.01 | Nomar, Joe | - | As a user, I want a profile with my contact information. |
+| M | 2 | US 03.02.01 | Nomar, Joe | - | As a user, I want to edit the contact information in my profile. |
+| M | 1 | US 03.03.01 | Nomar, Joe | - | As a user, I want to, when a username is presented for a dialogue interface, retrieve and show its contact information.|
 
 
 ### Searching
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
-| H | 3 | US 04.01.01 | TBA | - | As a driver, I want to browse and search for open requests by geo-location. |
+| H | 3 | US 04.01.01 | Debangana | - | As a driver, I want to browse and search for open requests by geo-location. |
 
 ### Accepting
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
-| L-M | 2 | US 05.01.01 | TBA | - | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
-| H | 2 | US 05.02.01 | TBA | - | As a driver, I want to view the current active request. |
-| M | 2 | US 05.03.01 | TBA | - | As a driver, I want to be notified if my ride offer was accepted. |
+| L-M | 2 | US 05.01.01 | Nick, Nicole, Joe Nomar | - | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. |
+| H | 2 | US 05.02.01 | Nick, Nicole, Joe Nomar | - | As a driver, I want to view the current active request. |
+| M | 2 | US 05.03.01 | Nick, Nicole, Joe Nomar | - | As a driver, I want to be notified if my ride offer was accepted. |
 
 ### Offline behavior
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
@@ -68,14 +68,14 @@ Status: Current Status of User Story
 ### Location
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
-| H | 1 | US 07.01.01 | TBA | - | As a rider, I want to specify a start and end geo locations on a map for a request. |
-| H | 1 | US 07.02.01 | TBA | - | As a driver, I want to view start and end geo locations on a map for a request. |
+| H | 1 | US 07.01.01 | Debangana | - | As a rider, I want to specify a start and end geo locations on a map for a request. |
+| H | 1 | US 07.02.01 | Debangana | - | As a driver, I want to view start and end geo locations on a map for a request. |
 
 ### Payment
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
-| L | 2 | US 08.01.01 | TBA | - | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. |
-| L | 3 | US 08.02.01 | TBA | - | As a driver I want to scan my rider's QR-Bucks to get paid! |
+| L | 2 | US 08.01.01 | Nasiv | - | As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. |
+| L | 3 | US 08.02.01 | Nasiv | - | As a driver I want to scan my rider's QR-Bucks to get paid! |
 
 ### BONUS FEATURES
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
