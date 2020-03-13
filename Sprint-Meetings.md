@@ -16,9 +16,13 @@ Meeting Notes
 Divide up work into 4 Work Areas:
 
 Driver/Rider Screens: Nicole/Nick
+
 Driver/Rider Map Screens: Debangana/Joe
+
 Firebase Functionalities: Nomar/Joe
+
 QR Payment Scheme: Nasiv
+
 
 Feedback:
 
