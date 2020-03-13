@@ -45,5 +45,12 @@ During a firebase transaction, when the internet quits, what to do.
 
 # Meeting for Week March. 9-13
 
+-Merge code together.
+
+-Address versioning/which user stories are completed/partially completed/backlogged.
+
+-Setup Travis CI.
+
+-Testing/Comments.
 
 
