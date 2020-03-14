@@ -104,6 +104,8 @@ US 07.02.01
 
 ## Nasiv:
 
+QR Scanner/Scanning Functionality
+
 Payment Pages
 
 US 08.01.01 
