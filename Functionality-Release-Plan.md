@@ -113,7 +113,8 @@ US 08.02.01
 US 01.07.01
 
 
-Backlogged (Too ambitious to complete for Project Part 3)
+## Backlogged (Too ambitious to complete for Project Part 3)
+
 US 03.01.01 - As a user, I want a profile with a unique username.
 
 US 03.01.01 - As a user, I want a profile with my contact information.
