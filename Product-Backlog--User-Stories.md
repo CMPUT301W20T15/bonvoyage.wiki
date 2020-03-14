@@ -90,9 +90,9 @@ C - Completed
 ### BONUS FEATURES
 | Priority | Pt | ID | TeamMem | Status | Complete Rationale |
 | --- | --- | --- | --- | --- | --- |
-| L | 1 | BONUS 9 | TBA | - | As a rider, I want to sign in with Phone(SMS). |
-| L | 1 | BONUS 9 | TBA | - | As a driver, I want to sign in with Phone(SMS). |
-Backlog
+| L | 1 | BONUS 9 | Joe | C | As a rider, I want to sign in with Phone(SMS). |
+| L | 1 | BONUS 9 | Joe | C | As a driver, I want to sign in with Phone(SMS). |
+# Backlog
 | L | 1 | BONUS 1 | TBA | - | As a rider, I want a help option in the menu. |
 | L | 1 | BONUS 1 | TBA | - | As a driver, I want a help option in the menu. |
 | L | 1 | BONUS 2 | TBA | - | As a rider, I want to report a driver for inappropriate behaviour. |
