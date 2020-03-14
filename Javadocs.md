@@ -1,4 +1,4 @@
 Code Documentation
 For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 
-![Javadocs](https://github.com/CMPUT301W20T15/bonvoyage/tree/master/javadocs)
+[Javadocs](https://github.com/CMPUT301W20T15/bonvoyage/tree/master/javadocs)
