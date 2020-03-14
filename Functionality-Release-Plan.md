@@ -1,44 +1,9 @@
 This contains information of when features will be completed. (IN PROGRESS -Schedule will be finished soon)
 
-# March.4-6 Completion Items
-US 01.01.01 - As a rider, I want to request rides between two locations.
-
-US 01.02.01 - As a rider, I want to see current request I have open.
-
-US 01.03.01 - As a rider, I want to be notified if my request is accepted.
-
-US 01.04.01 - As a rider, I want to cancel requests.
-
-US 01.07.01 - As a rider, I want to confirm the completion of a request and enable payment.
-
-US 01.08.01 - As a rider, I want to cancel a ride before the rider picks me up.
-
-US 1.10.01 - As a rider, I want to see the driver's profile and ratings.
-
-US 02.01.01 - As a rider or driver, I want to see the status of a request that I am involved in.
-
-US 03.01.01 - As a user, I want a profile with a unique username.
-
-US 03.01.01 - As a user, I want a profile with my contact information.
-
-US 03.02.01 - As a user, I want to edit the contact information in my profile.
-
-US 03.03.01 - As a user, I want to, when a username is presented for a dialogue interface, retrieve and show its contact information.	
-
-US 04.01.01 - As a driver, I want to browse and search for open requests by geo-location.
-
-US 05.01.01 - As a driver, I want to accept a request I agree with and accept that offered payment upon completion.
-
-US 05.02.01 - As a driver, I want to view the current active request.
-
-US 05.03.01 - As a driver, I want to be notified if my ride offer was accepted.
-
-US 07.01.01 - As a rider, I want to specify a start and end geo locations on a map for a request.
-
-US 07.02.01 - As a driver, I want to view start and end geo locations on a map for a request.
-
-
+# Project Part 3 Completion Items
+	
 ## Joe:
+
 Sign In Firebase Activites (Email/Phone Authentication)
 
 Map Geolocation Search
@@ -47,23 +12,112 @@ Driver Map Home Page
 
 Associated User Stories:
 
+US 04.01.01
+
 US 07.01.01
+
 US 07.02.01
+
 
 ## Nomar:
 
 Login Firebase Activites
+
 Rider/Driver Firebase Activities
+
 Payment Firebase Activities
+
+Associated User Stories:
+
+US 01.02.01
+
+US 01.03.01
+
+US 01.04.01
+
+US 01.07.01
+
+US 05.02.01
+
+US 05.03.01
+
 
 ## Nick:
 
+Update UML
+Rider/Driver Screens and Flow
+
+Associated User Stories:
+US 01.01.01
+
+US 01.02.01
+
+US 01.03.01
+
+US 01.04.01
+
+US 01.08.01
+
+US 02.01.01
+
+US 05.01.01
+
+US 05.02.01
+
+US 05.03.01
+
+
 ## Nicole:
+
+Rider/Driver Screens and Flow
+
+Associated User Stories:
+US 01.01.01
+
+US 01.02.01
+
+US 01.03.01
+
+US 01.04.01
+
+US 01.08.01
+
+US 02.01.01
+
+US 05.01.01
+
+US 05.02.01
+
+US 05.03.01
+
 
 ## Debangana:
 
+Assigned Storyboard Update Task
+
+US 04.01.01
+
+US 07.01.01
+
+US 07.02.01
+
+
 ## Nasiv:
+
 Payment Pages
 
 US 08.01.01 
+
 US 08.02.01 
+
+US 01.07.01
+
+
+Backlogged (Too ambitious to complete for Project Part 3)
+US 03.01.01 - As a user, I want a profile with a unique username.
+
+US 03.01.01 - As a user, I want a profile with my contact information.
+
+US 03.02.01 - As a user, I want to edit the contact information in my profile.
+
+US 03.03.01 - As a user, I want to, when a username is presented for a dialogue interface, retrieve and show its contact information.
