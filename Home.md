@@ -28,7 +28,7 @@ Distribution</a>
 <br><br>
 Project Part Three:
 
-<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/TA-Feedback" >TA Feedback</a><br>
-<br><br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/UML-Diagram">UML Diagrams</a>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/TA-Feedback" >TA Feedback</a>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/UML-Diagram">UML Diagrams</a>
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Sprint-Meetings" >Sprint Meetings</a>
 </span>
