@@ -9,6 +9,8 @@ Below is a specific link of each User Story, Progress, and Assigned Team Member.
 	
 ## Joe:
 
+Update Git Wikipages
+
 Sign In Firebase Activites (Email/Phone Authentication)
 
 Map Geolocation Search
