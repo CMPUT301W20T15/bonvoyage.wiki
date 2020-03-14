@@ -4,6 +4,8 @@ This contains information of when features will be completed.
 
 Work was divided based off of area and work units to ensure each person has an equal workload.
 
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Product-Backlog--User-Stories" >Updated: User Stories</a><br>
+
 	
 ## Joe:
 
