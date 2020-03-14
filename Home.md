@@ -28,6 +28,8 @@ Distribution</a>
 <br><br>
 Project Part Three:
 
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Functionality-Release-Plan" >Product Backlog</a>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Product-Backlog--User-Stories" >Updated: User Stories</a>
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Javadocs" >Javadocs: Code Documentation</a>
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/TA-Feedback" >TA Feedback</a>
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/UML-Diagram">UML Diagrams</a>
