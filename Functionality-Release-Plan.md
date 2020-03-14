@@ -3,7 +3,7 @@ This contains information of when features will be completed.
 # Project Part 3 Completion Items
 
 Work was divided based off of area and work units to ensure each person has an equal workload.
-
+Below is a specific link of each User Story, Progress, and Assigned Team Member.
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Product-Backlog--User-Stories" >Updated: User Stories</a><br>
 
 	
