@@ -1,6 +1,9 @@
-This contains information of when features will be completed. (IN PROGRESS -Schedule will be finished soon)
+This contains information of when features will be completed.
 
 # Project Part 3 Completion Items
+
+Work was divided based off of area and work units to ensure each person has an equal workload.
+
 	
 ## Joe:
 
