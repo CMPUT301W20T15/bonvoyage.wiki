@@ -4,7 +4,7 @@ Rohan's Feedback
 
 _"One thing I would suggest is that every team member should roughly contribute equally and regularly to the project repo."_
 
-**How we addressed it: _Tried_ to divide work evenly for this project. **
+**How we addressed it: Tried ... to divide work evenly for this project. **
 
 
 _Geolocation has auto complete._
