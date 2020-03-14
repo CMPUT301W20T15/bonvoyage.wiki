@@ -2,6 +2,17 @@
 
 ## Code
 
+FirebaseDatabase:
+https://firebase.google.com/docs/reference/android/com/google/firebase/database/DataSnapshot
+
+Firebase Authentication:
+https://firebase.google.com/docs/auth/android/email-link-auth
+https://firebase.google.com/docs/auth/android/phone-auth
+
+CodingWithMitch: -->Map functionality
+https://www.youtube.com/watch?v=OknMZUnTyds&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt
+
+
 ## Wireframe Prototypes
 
 https://www.sketchappsources.com/resource/download-3038.html
