@@ -92,6 +92,7 @@ C - Completed
 | --- | --- | --- | --- | --- | --- |
 | L | 1 | BONUS 9 | Joe | C | As a rider, I want to sign in with Phone(SMS). |
 | L | 1 | BONUS 9 | Joe | C | As a driver, I want to sign in with Phone(SMS). |
+| L | 1 | BONUS 10 | Nick | C | As a rider, I want to be able to text the driver who accepted a request. |
  Backlog
 | L | 1 | BONUS 1 | TBA | - | As a rider, I want a help option in the menu. |
 | L | 1 | BONUS 1 | TBA | - | As a driver, I want a help option in the menu. |
