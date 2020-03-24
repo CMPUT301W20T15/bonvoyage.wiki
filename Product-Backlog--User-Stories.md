@@ -35,7 +35,7 @@ C - Completed
 | H | 3 | US 01.03.01 | Nomar, Joe | VC | As a rider, I want to be notified if my request is accepted. |
 | H | 1 | US 01.04.01 | Nick, Nicole, Nomar, Joe | VC | As a rider, I want to cancel requests. |
 | L | 1 | US 01.05.01 | Nick, Nicole | IP | As a rider, I want to be able to phone the driver who accepted a request. |
-| L | 1 | US 01.05.01 | TBA | - | As a rider, I want to be able to email the driver who accepted a request. |
+| L | 1 | US 01.05.01 | Nasiv | C | As a rider, I want to be able to email the driver who accepted a request. |
 | L | 1 | US 01.06.01 | Nick, Nicole | IP | As a rider, I want an estimate of a fair fare to offer to drivers. |
 | L | 1 | US 01.06.01 | Nick, Nicole | IP | As a rider, I want to offer a higher fair fare to drivers. |
 | M | 1 | US 01.07.01 | Nasiv | VC | As a rider, I want to confirm the completion of a request and enable payment. |
