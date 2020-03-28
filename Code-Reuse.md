@@ -2,6 +2,9 @@
 
 ## Code
 
+Phone Authentication:
+https://www.youtube.com/watch?v=KVnJCOBsWGQ
+
 FirebaseDatabase:
 https://firebase.google.com/docs/reference/android/com/google/firebase/database/DataSnapshot
 
