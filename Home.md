@@ -1,5 +1,5 @@
 # Welcome to the bonvoyage wiki!
-![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/header4.PNG)
+![](https://raw.githubusercontent.com/CMPUT301W20T15/bonvoyage/master/doc/UI_Mockups_Images/header4.png)
 
 ## Team Members
 Nick Anderson - nick98anderson
