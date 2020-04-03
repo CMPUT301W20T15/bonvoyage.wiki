@@ -1,15 +1,18 @@
-# Meeting for Week Feb. 24-28
+# Meeting for Week March.30-April.3
 
-Meeting Notes
+# Meeting for Week March. 23-27
 
--Organize deliverables
+# Meeting for Week March. 16-20
 
--Assign work units
+# Meeting for Week March. 9-13
 
--Finalize a set meeting date
+-Merge code together for Project Part III.
 
--Clarify expectations/What is expected to be completed by next Sprint Meeting.
+-Address versioning/which user stories are completed/partially completed/backlogged.
 
+-Setup Travis CI.
+
+-Testing/Comments.
 
 # Meeting for Week March. 2-6
 
@@ -42,15 +45,24 @@ During a firebase transaction, when the internet quits, what to do.
 
 -->Use sqlite that has the api functionality of firebase (store locally), when connected back, update the firebase if needed. 
 
+# Meeting for Week Feb. 24-28
 
-# Meeting for Week March. 9-13
+Meeting Notes
 
--Merge code together.
+-Organize deliverables
 
--Address versioning/which user stories are completed/partially completed/backlogged.
+-Assign work units
 
--Setup Travis CI.
+-Finalize a set meeting date
 
--Testing/Comments.
+-Clarify expectations/What is expected to be completed by next Sprint Meeting.
+
+
+
+
+
+
+
+
 
 
