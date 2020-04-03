@@ -36,3 +36,13 @@ Project Part Three:
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/UML-Diagram">UML Diagrams</a><br>
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Sprint-Meetings" >Sprint Meetings</a><br>
 </span>
+
+Project Part Four:
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Functionality-Release-Plan" >Product Backlog/Work Distribution</a><br>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Product-Backlog--User-Stories" >Updated: User Stories</a><br>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Interactive-Storyboard" >Updated: Storyboard</a><br>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Javadocs" >Javadocs: Code Documentation</a><br>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/TA-Feedback" >TA Feedback</a><br>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/UML-Diagram">UML Diagrams</a><br>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Sprint-Meetings" >Sprint Meetings</a><br>
+</span>
