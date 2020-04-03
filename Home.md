@@ -17,7 +17,7 @@ Nicole Hagerman - nicolelisa
 <span style = "height:200px; width:200px; background-color: #f6d365; background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);">
 <br>
 Project Part Four:
-<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Functionality-Release-Plan" >Work Distribution</a><br>
+<br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Work-Distribution-Project-Part-4" >Work Distribution</a><br>
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Product-Backlog--User-Stories" >Updated: User Stories</a><br>
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Interactive-Storyboard" >Updated: Storyboard</a><br>
 <br>&emsp;&emsp;<a href = "https://github.com/CMPUT301W20T15/bonvoyage/wiki/Javadocs" >Javadocs: Code Documentation</a><br>
