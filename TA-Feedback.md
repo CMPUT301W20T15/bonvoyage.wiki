@@ -1,13 +1,13 @@
 # Project Part 4
 
 have seperate collections of ride requests
-- active ride requests
-- on going ride requests
-- completed ride requests
-add rider and driver details alongside with the these rider requests collections
+- active ride requests ✅
+- on going ride requests ✅
+- completed ride requests ✅
+- add rider and driver details alongside with the these rider requests collections ✅
 - driver can press a button which signals the app that this request is finished now, and asks for payment
-validating the amount of payment
--
+validating the amount of payment ✅
+
 add a brief description on the readme about what the app is about
 a small tutorial on how to use the app and what the app is about
 
