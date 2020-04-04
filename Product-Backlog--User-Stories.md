@@ -93,3 +93,4 @@ C - Completed
 | L | 1 | BONUS 9 | Joe | C | As a rider, I want to sign in with Phone(SMS). |
 | L | 1 | BONUS 9 | Joe | C | As a driver, I want to sign in with Phone(SMS). |
 | L | 1 | BONUS 10 | Nick | C | As a rider, I want to be able to text the driver who accepted a request. |
+| L | 1 | BONUS 11 | Nomar | C | As a rider and driver, I want to be able to verify my email login (Send verification link to user email). |
