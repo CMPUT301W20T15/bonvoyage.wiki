@@ -93,16 +93,3 @@ C - Completed
 | L | 1 | BONUS 9 | Joe | C | As a rider, I want to sign in with Phone(SMS). |
 | L | 1 | BONUS 9 | Joe | C | As a driver, I want to sign in with Phone(SMS). |
 | L | 1 | BONUS 10 | Nick | C | As a rider, I want to be able to text the driver who accepted a request. |
- Backlog
-| L | 1 | BONUS 1 | TBA | - | As a rider, I want a help option in the menu. |
-| L | 1 | BONUS 1 | TBA | - | As a driver, I want a help option in the menu. |
-| L | 1 | BONUS 2 | TBA | - | As a rider, I want to report a driver for inappropriate behaviour. |
-| L | 1 | BONUS 2 | TBA | - | As a driver, I want to report a user for inappropriate behaviour. |
-| L | 1 | BONUS 3 | TBA | - | As a rider, I want to sign in with Google(or Twitter or Facebook). |
-| L | 1 | BONUS 3 | TBA | - | As a driver, I want to sign in with Google(or Twitter or Facebook). |
-| L | 1 | BONUS 4 | TBA | - | As a rider, I want to take a photo for my profile picture. |
-| L | 1 | BONUS 4 | TBA | - | As a driver, I want to take a photo for my profile picture. |
-| L | 1 | BONUS 5 | TBA | - | As a rider, I want a time estimate of the ride remaining. |
-| L | 1 | BONUS 6 | TBA | - | As a rider, I want to see the vehicle type. |
-| L | 1 | BONUS 7 | TBA | - | As a rider, I want to see the license plate of the driver. |
-| L | 1 | BONUS 8 | TBA | - | As a rider, I want to see the capacity of the vehicle. |
