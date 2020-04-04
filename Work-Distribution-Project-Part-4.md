@@ -24,6 +24,8 @@
 
 # Nomar
 
+-Offline Behaviour.
+
 -Firebase methods for user wallet.
 
 -Firebase methods for updating user profile.
@@ -48,3 +50,8 @@
 
 # Nicole
 
+-Incorporating Travis CI
+
+-Ride trip cost calculation
+
+-Rider cost request activity.
