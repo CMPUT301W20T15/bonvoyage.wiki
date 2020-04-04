@@ -15,6 +15,10 @@ https://firebase.google.com/docs/auth/android/phone-auth
 CodingWithMitch: -->Map functionality
 https://www.youtube.com/watch?v=OknMZUnTyds&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt
 
+QR Scanner/Generator: https://github.com/androidmads/QRGenerator
+
+Material Drawer: https://github.com/mikepenz/MaterialDrawer/tree/v6.1.2
+
 
 ## Wireframe Prototypes
 
