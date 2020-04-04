@@ -1,8 +1,22 @@
 # Meeting for Week March.30-April.3
 
+-Group Debugging/Pair Programming.
+
+-Make sure all user stories are completed.
+
+-Integrate app together.
+
+-Practice for demo and record back up demo video.
+
 # Meeting for Week March. 23-27
 
+-Check on what everyone is working on.
+
 # Meeting for Week March. 16-20
+
+-Address Rohan's feedback for project part IV.
+
+-Review what needs to be completed for project part IV.
 
 # Meeting for Week March. 9-13
 
