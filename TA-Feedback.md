@@ -2,22 +2,21 @@
 
 have seperate collections of ride requests
 - active ride requests ✅
-- on going ride requests ✅
-- completed ride requests ✅
-- add rider and driver details alongside with the these rider requests collections ✅
+- on going ride requests ✅ 
+- completed ride requests ✅ 
+- add rider and driver details alongside with the these rider requests collections ✅ 
 - driver can press a button which signals the app that this request is finished now, and asks for payment
-validating the amount of payment ✅
+validating the amount of payment ✅ 
 
-add a brief description on the readme about what the app is about
-a small tutorial on how to use the app and what the app is about
-
-need to test out the payments of the rider and driver
-- a blank bank account for the driver and rider
-- check consistency between the two users
-uml is too small
-multiplicity is missing in uml
-manhattan distance between start and end destination is fine
-if we update the gradle version to 6 it will increase the speed process of Travis CI building
+- add a brief description on the readme about what the app is about
+a small tutorial on how to use the app and what the app is about ✅ 
+need to test out the payments of the rider and driver 
+- a blank bank account for the driver and rider ✅
+- check consistency between the two users ✅
+- uml is too small ✅
+- multiplicity is missing in uml ✅
+- manhattan distance between start and end destination is fine ✅ 
+- if we update the gradle version to 6 it will increase the speed process of Travis CI building ✅ 
 
 # Project Part 3
 
